@@ -20,6 +20,14 @@ def read_messages(chat, areas):
     return extract(chat, areas)
 
 
+def clock(hour):
+    """Turn 22.5 into 10:30pm. Hours past 24 are after midnight."""
+    h, m = divmod(round(hour * 60), 60)
+    h %= 24
+    minutes = f":{m:02d}" if m else ""
+    return f"{h % 12 or 12}{minutes}{'am' if h < 12 else 'pm'}"
+
+
 def show_understood(found):
     """Show what the AI understood, so a wrong reading is easy to spot."""
     budget = f"${found.max_price}" if found.max_price is not None else "any"
@@ -27,6 +35,7 @@ def show_understood(found):
     st.caption(safe(
         f"I read: {found.party_size or '?'} people · budget {budget} · "
         f"{where or 'anywhere'} · {', '.join(found.diets) or 'no diet needs'}"
+        + (f" · open at {clock(found.open_until)}" if found.open_until is not None else "")
     ))
     if found.other_needs:
         st.warning(safe("I can't check these, so ask the restaurant: " + ", ".join(found.other_needs)))
