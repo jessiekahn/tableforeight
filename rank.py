@@ -8,7 +8,7 @@ BOOKING_ORDER = {"easy": 0, "medium": 1, "hard": 2}
 
 
 def score(restaurant):
-    """Lower sorts first: your favorites, then easier to book, then cheaper."""
+    """Lower sorts first: Jessie's picks, then easier to book, then cheaper."""
     return (
         not restaurant.my_pick,
         BOOKING_ORDER.get(restaurant.reservation, 1),
@@ -35,7 +35,7 @@ def reasons(r, request):
     """Why this place works for the group."""
     found = []
     if r.my_pick:
-        found.append("one of your favorites")
+        found.append("one of Jessie's picks")
     wanted_areas = {n.lower() for n in request.neighborhoods}
     shared = r.subway_lines & {line.lower() for line in request.subway_lines}
     if r.neighborhood.lower() in wanted_areas:

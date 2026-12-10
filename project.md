@@ -139,9 +139,9 @@ Each offer loosens one thing. Diets are never loosened.
 
 ## Evaluation
 `evaluate.py` runs made-up, labeled messages from `test_messages.json` and scores
-each field. The first set of 10 scored 10/10 on `gemini-3.5-flash-lite`, which
-shows the set was easy. Follow-up and late-night cases were added afterward;
-record their scores here.
+each field. All 16 development cases, including follow-ups and late-night
+requests, scored 16/16 on `gemini-3.5-flash-lite`. The cases were written
+alongside the prompt, so this does not show how well it reads unseen messages.
 
 The rules, ranking and follow-up logic have unit tests (`python3 -m unittest`).
 
