@@ -2,10 +2,19 @@
 
 Paste messy group messages, get dinner spots that fit everyone.
 
-It asks a follow-up when the group size is missing or nothing fits.
+**Try it:** https://tableforeight.streamlit.app
 
-**Design:** the AI only reads the messages (`extract.py`). Plain Python enforces
-the hard rules: location, budget, diet and group size (`filter.py`).
+## How it works
+
+1. **The AI reads.** Gemini turns the messages into structured fields: group
+   size, budget, location, diet and how late you need it open (`extract.py`).
+2. **Code decides.** Plain Python drops any restaurant that breaks one of those
+   rules (`filter.py`).
+3. **Top three.** The matches are ranked and shown with reasons and tradeoffs
+   (`rank.py`).
+
+If the group size is missing or nothing fits, it asks a follow-up
+(`followup.py`). It never drops a diet need to find a match.
 
 ## Run it
 
