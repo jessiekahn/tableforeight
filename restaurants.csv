@@ -1,0 +1,65 @@
+﻿name,neighborhood,subway_lines,price_per_person,diets,max_party,cuisine,notes,guessed,source,reservation,my_pick,website,hours,closes
+John's of 12th Street,East Village,L; 6,40,vegetarian; vegan,12,Italian,Separate vegan menu and set party menus,"max_party, reservation",https://www.opentable.com/r/johns-of-12th-street-new-york,easy,,,,
+Supper,East Village,F,50,vegetarian,30,Italian,Big back room. Cash only,"price, diets, reservation",https://www.theinfatuation.com/new-york/reviews/supper,medium,,,,
+Szechuan Mountain House,East Village,L; 6; R; W,40,vegetarian,8,Sichuan,Tagged for big groups,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-the-east-village,medium,,,,
+Mala Project,East Village,L; 6; F,40,vegetarian,8,Sichuan dry pot,Tagged for big groups,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-the-east-village,medium,,,,
+CheLi,East Village,L; 6; R; W,55,vegetarian,8,Shanghainese,Tagged for big groups,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-the-east-village,medium,yes,,,
+Adda,East Village,F; 6,60,vegetarian,24,Indian,Private room for 24,"price, diets, reservation",https://www.theinfatuation.com/new-york/guides/where-to-have-a-private-dinner-in-nyc-right-now,hard,,,,
+Superiority Burger,East Village,L; F,30,vegetarian; vegan,8,Vegetarian,Casual; check it can seat your group,"price, max_party, reservation",https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-the-east-village,easy,,,,
+Haile,East Village,L,40,vegetarian,8,Ethiopian,Entrees come with vegetable sides,"price, max_party, reservation",https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-the-east-village,easy,,,,
+Yellow Rose,East Village,L; 4; 5; 6; N; Q; R; W,35,vegetarian,8,Tex-Mex,Has vegan cashew queso,"price, max_party, reservation",https://www.theinfatuation.com/new-york/guides/the-best-restaurants-in-the-east-village,easy,,,,
+Sammy's Roumanian,Lower East Side,F; J; M; Z,80,,20,Eastern European,Party atmosphere with singalongs,"price, max_party, reservation",https://www.theinfatuation.com/new-york/guides/best-lower-east-side-restaurants,medium,,,,
+Eel Bar,Lower East Side,F; J; M; Z; B; D,60,vegetarian,8,Basque,Booths; good for drinks and snacks,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/best-lower-east-side-restaurants,medium,,,,
+Katz's Delicatessen,Lower East Side,F,85,,40,Deli,Price is the dinner party menu,reservation,https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,easy,,,,
+Wu's Wonton King,Lower East Side,F,40,vegetarian,12,Cantonese,Large round tables,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/restaurants-for-big-groups,medium,,,,
+Shukette,Chelsea,C; E,75,vegetarian,8,Middle Eastern,Book weeks ahead,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/chelsea-market-chelsea-restaurants-nyc,hard,,,,
+Sappe,Chelsea,1; 2; 3; A; C; E; L,50,vegetarian,10,Thai,Loud and lively,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/chelsea-market-chelsea-restaurants-nyc,medium,,,,
+Chama Mama,Chelsea,1; 2; 3; F; M; L,75,vegetarian,25,Georgian,$75 feast for 10-15; more for 16-25,"diets, reservation",https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,easy,,,,
+Hav & Mar,Chelsea,7; C; E,90,vegetarian,25,Seafood,Private dining inquiries,"price, diets, reservation",https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,medium,,,,
+Boqueria,Flatiron,1; F; M,52,vegetarian,20,Spanish tapas,Group tasting menus $52 and $65,"diets, reservation",https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,easy,,,,
+Leo,Williamsburg,L; J; M; Z,45,vegetarian,26,Pizza,$45 set menu for 8-15,reservation,https://www.theinfatuation.com/new-york/guides/restaurants-for-big-groups,easy,,,,
+Laser Wolf,Williamsburg,L,70,vegetarian,8,Israeli grill,Vegetable mezze with each entree,none,https://www.theinfatuation.com/new-york/guides/best-williamsburg-restaurants,medium,yes,,,
+Misi,Williamsburg,L; J; M; Z,75,vegetarian,20,Italian,Group bookings 8-20,"price, diets, reservation",https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,hard,,,,
+Lilia,Williamsburg,L; G,90,vegetarian,20,Italian,Group bookings 12-20,"price, diets, reservation",https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,hard,,,,
+Balera,Williamsburg,L,70,vegetarian,12,Italian,$70 family-style menu for larger groups,"max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/restaurants-for-big-groups,medium,,,,
+Bonnie's,Williamsburg,L; G,60,vegetarian,8,Cantonese American,Tagged for big groups,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/best-williamsburg-restaurants,hard,,,,
+Bamonte's,Williamsburg,L; G,60,vegetarian,12,Italian,Old-school red sauce,"price, max_party, diets, reservation",https://www.theinfatuation.com/new-york/guides/restaurants-for-big-groups,medium,,,,
+Le Crocodile,Williamsburg,L,105,vegetarian,40,French,Price is a sample group prix fixe,"diets, reservation",https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,medium,,,,
+Gramercy Tavern,Flatiron,6; R; W; L; N; Q; 4; 5,100,vegetarian,4,American,Group dining up to 20,none,https://roamrecs.com/guide/best-team-dinner-restaurants-nyc,medium,yes,,,
+Peasant,Nolita,6; J; Z; B; D; F; M,70,vegetarian,20,Italian,,none,not checked online,easy,yes,http://www.peasantnyc.com,Dinner to about 9:30pm; Fri-Sat 10:30pm (listings differ),22.5
+Casa Mono,Gramercy,L; 4; 5; 6; N; Q; R; W,50,,4,Spanish,,none,not checked online,medium,yes,,,
+Ho Foods,East Village,6; F,30,vegetarian,8,Taiwanese,Small space,none,not checked online,easy,yes,http://www.hofoodsnyc.com,Dinner to 10pm (Sun 9pm); closed Tue,22
+Roscioli,SoHo,C; E; 1; B; D; F; M,80,vegetarian,6,Italian,,none,not checked online,hard,yes,,,
+Aloha Alley,Dumbo,F; A; C,25,,20,Hawaiian,,none,https://www.toasttab.com/local/order/aloha-alley-inc,easy,yes,,,
+Cho Dang Gol,Koreatown,B; D; F; M; N; Q; R; W,40,vegetarian,12,Korean,,none,not checked online,medium,yes,,Noon to about 9:30pm,21.5
+Rolo's,Ridgewood,M; L,60,vegetarian,8,American,Private room up to 26,none,https://prod.thevendry.com/venue/172452/rolos-brooklyn-ny,medium,yes,,,
+Nowon,East Village,F; L,50,,8,Korean American,,none,not checked online,hard,yes,,,
+Soothr,East Village,L; 4; 5; 6; N; Q; R; W,36,vegetarian,8,Thai,,none,not checked online,easy,yes,https://soothrnyc.com,"Lunch 12-3:30; dinner to 10pm, Fri-Sat to 11pm",23
+Fish Cheeks,NoHo,6; B; D; F; M,60,vegetarian,8,Thai seafood,,none,not checked online,medium,yes,,,
+Fiaschetteria Pistoia,East Village,L,45,vegetarian,12,Italian,,none,not checked online,easy,yes,https://www.fiaschetteriapistoia.com,Daily 5:30-10:30pm,22.5
+Spes,East Village,L,50,gluten-free; vegetarian,20,Italian,Gluten-free pasta and bread; hosts private parties,none,https://mindtrip.ai/restaurant/new-york-city/spes/re-2oRPo5jO,easy,yes,https://spes.wine,Tue-Thu and Sun 5-11pm; Fri-Sat to midnight; closed Mon,24
+Swoony's,Carroll Gardens,F; G,60,vegetarian,12,American,Reservations open 14 days ahead,none,https://amadzienka.substack.com/p/swoonys,easy,yes,,,
+Au Cheval,Tribeca,6; J; Z; N; Q; R; W,45,,6,Burgers,,none,not checked online,medium,yes,https://www.auchevaldiner.com/nyc/about,Dinner to 10:30pm; Fri-Sat 11:30pm,23.5
+Scarpetta,NoMad,6; R; W,100,vegetarian,20,Italian,,none,not checked online,medium,yes,,,
+Misipasta,Williamsburg,L; J; M; Z,50,vegetarian,4,Italian,,none,not checked online,easy,yes,,,
+Atoboy,NoMad,6; R; W,100,,8,Korean,,none,not checked online,medium,yes,,,
+Shoo Shoo,Nolita,J; Z; B; D; 6,60,vegetarian,20,Mediterranean,6 upstairs; up to 14 downstairs,none,https://resy.com/cities/ny/shoo-shoo,easy,yes,https://resy.com/cities/ny/shoo-shoo,Tue-Wed to 11pm; Thu-Sat to midnight; Sun 10pm,24
+Sobaya,East Village,6; L,45,vegetarian,8,Japanese,,none,not checked online,easy,yes,http://www.sobaya-nyc.com,Noon-9pm; Fri-Sat to 10pm; Sun to 8pm,22
+Hillstone,NoMad,6,60,,6,American,,none,not checked online,hard,yes,,,
+Pranakhon,Greenwich Village,L; 4; 5; 6; N; Q; R; W,45,vegetarian,20,Thai,,none,not checked online,easy,yes,,,
+Thursday Kitchen,East Village,L; 6; F,50,vegetarian,8,Korean fusion,,"price, max_party, diets, reservation",not checked online,medium,yes,,,
+Risotteria Melotti,East Village,F; 6,50,gluten-free; vegetarian,8,Italian,All gluten-free. Email for 5 or more,"max_party, reservation",https://www.opentable.com/r/risotteria-melotti-new-york,easy,yes,,,
+COCODAQ,Flatiron,6; R; W,75,,10,Korean fried chicken,,"price, max_party, reservation",not checked online,hard,yes,,,
+Joe & Pat's,East Village,L; 6,35,vegetarian,8,Pizza,,"price, max_party, diets, reservation",not checked online,easy,yes,,,
+Momoya,Chelsea,1; C; E,55,vegetarian,8,Japanese,,"price, max_party, diets, reservation",not checked online,easy,yes,,,
+Virginia's,East Village,F,65,vegetarian,8,American,,"price, max_party, diets, reservation",https://www.timeout.com/newyork/restaurants/virginias-2,medium,yes,,,
+ULUH,East Village,L; 6,45,vegetarian,10,Chinese,,"price, max_party, diets, reservation",not checked online,medium,yes,,,
+Thai Villa,Flatiron,6; R; W; L; N; Q; 4; 5,45,vegetarian,12,Thai,,"price, max_party, diets, reservation",not checked online,easy,yes,https://www.thaivillanyc.com,Dinner to 10:15pm; Fri-Sat about 10:40pm,22.5
+Friend of a Farmer,Gramercy,L; 4; 5; 6; N; Q; R; W,45,vegetarian,8,American,,"price, max_party, diets, reservation",not checked online,medium,yes,,,
+Little Ruby's,SoHo,6; B; D; F; M,40,vegetarian,6,Australian cafe,,"price, max_party, diets, reservation",not checked online,medium,yes,,,
+Sao Mai,East Village,L,35,vegetarian,8,Vietnamese,,"price, max_party, diets, reservation",not checked online,easy,yes,https://www.ordersaomai.com,About 11am-9:30 or 10pm (listings differ),21.5
+12 Chairs,SoHo,C; E; 1; B; D; F; M,40,vegetarian,8,Israeli,,"price, max_party, diets, reservation",not checked online,easy,yes,https://12chairscafe.com,8am-11pm; Fri-Sat to midnight,24
+Lil Frankie's,East Village,F,45,vegetarian,10,Italian,Cash only,"price, max_party, diets, reservation",https://www.fkanyc.com/blog/best-late-night-food-nyc,medium,,,To 2am; Fri-Sat to 4am,28
+Kellogg's Diner,Williamsburg,L; G,30,vegetarian,8,Diner,,"price, max_party, diets, reservation",https://helpnewyork.com/where-to-eat-in-nyc-after-midnight-the-best-late-night-restaurants-by-borough-2026/,easy,,,Open 24 hours,30
+Empanada Mama,East Village,L,25,vegetarian,6,Colombian,,"price, max_party, diets, reservation",https://www.fkanyc.com/blog/best-late-night-food-nyc,easy,,,Open 24 hours,30
+7th Street Burger,East Village,6,20,,4,Burgers,Counter service,"price, max_party, reservation",https://helpnewyork.com/late-night-eats-nyc-after-midnight-borough-by-borough-may-2026/,easy,,,Fri-Sun to 3am,27

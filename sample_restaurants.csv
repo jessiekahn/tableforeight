@@ -1,0 +1,5 @@
+name,neighborhood,subway_lines,price_per_person,diets,max_party,cuisine,notes
+Sample Noodle Bar,East Village,L; 6,30,vegetarian; vegan,8,noodles,made-up entry
+Sample Trattoria,Williamsburg,L,55,vegetarian,12,italian,made-up entry
+Sample Taqueria,Chelsea,C; E,35,vegetarian; gluten-free,10,mexican,made-up entry
+Sample Steakhouse,Midtown,B; D; F; M,95,gluten-free,20,steakhouse,made-up entry

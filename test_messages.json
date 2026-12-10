@@ -1,0 +1,191 @@
+[
+  {
+    "message": "6 of us, one vegetarian, off the L, under $50",
+    "expected": {
+      "party_size": 6,
+      "max_price": 50,
+      "neighborhoods": [],
+      "subway_lines": [
+        "L"
+      ],
+      "diets": [
+        "vegetarian"
+      ]
+    }
+  },
+  {
+    "message": "dinner for 8 in chelsea or williamsburg?",
+    "expected": {
+      "party_size": 8,
+      "max_price": null,
+      "neighborhoods": [
+        "Chelsea",
+        "Williamsburg"
+      ],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "me and 3 friends want something in the east village",
+    "expected": {
+      "party_size": 4,
+      "max_price": null,
+      "neighborhoods": [
+        "East Village"
+      ],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "Sam: i can do $70\nPriya: pls under 40 im broke\nSam: ok. there's 5 of us",
+    "expected": {
+      "party_size": 5,
+      "max_price": 40,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "we're 10. wait no, Jo and Al bailed so 8. near the 6 train",
+    "expected": {
+      "party_size": 8,
+      "max_price": null,
+      "neighborhoods": [],
+      "subway_lines": [
+        "6"
+      ],
+      "diets": []
+    }
+  },
+  {
+    "message": "7 ppl, anywhere but williamsburg, SoHo would be great",
+    "expected": {
+      "party_size": 7,
+      "max_price": null,
+      "neighborhoods": [
+        "SoHo"
+      ],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "party of 4, two are vegan and one is gluten free",
+    "expected": {
+      "party_size": 4,
+      "max_price": null,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": [
+        "vegan",
+        "gluten-free"
+      ]
+    }
+  },
+  {
+    "message": "birthday for 12!! nothing too pricey. F or G train",
+    "expected": {
+      "party_size": 12,
+      "max_price": null,
+      "neighborhoods": [],
+      "subway_lines": [
+        "F",
+        "G"
+      ],
+      "diets": []
+    }
+  },
+  {
+    "message": "there'll be 6, max $60 each, one person has a nut allergy",
+    "expected": {
+      "party_size": 6,
+      "max_price": 60,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "who's free for dinner friday? thinking nolita",
+    "expected": {
+      "party_size": null,
+      "max_price": null,
+      "neighborhoods": [
+        "Nolita"
+      ],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "Group: dinner in soho?\nApp: How many people are going?\nGroup: 5",
+    "expected": {
+      "party_size": 5,
+      "max_price": null,
+      "neighborhoods": [
+        "SoHo"
+      ],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "Group: 4 of us in chelsea under $30\nApp: Nothing fits all of that. The cheapest match is about $50 per person. Is that OK?\nGroup: yeah fine",
+    "expected": {
+      "party_size": 4,
+      "max_price": 50,
+      "neighborhoods": [
+        "Chelsea"
+      ],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "Group: 4 of us in chelsea under $30\nApp: Nothing fits all of that. The cheapest match is about $50 per person. Is that OK?\nGroup: no way",
+    "expected": {
+      "party_size": 4,
+      "max_price": 30,
+      "neighborhoods": [
+        "Chelsea"
+      ],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "Group: 12 of us in dumbo\nApp: Nothing fits in that area. Are you open to going anywhere?\nGroup: sure",
+    "expected": {
+      "party_size": 12,
+      "max_price": null,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": []
+    }
+  },
+  {
+    "message": "4 of us, need somewhere still open at 1am",
+    "expected": {
+      "party_size": 4,
+      "max_price": null,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": [],
+      "open_until": 25
+    }
+  },
+  {
+    "message": "late night eats for 3",
+    "expected": {
+      "party_size": 3,
+      "max_price": null,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": [],
+      "open_until": 23
+    }
+  }
+]
