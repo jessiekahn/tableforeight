@@ -9,7 +9,8 @@ import time
 from extract import MODEL, extract, restaurant_file
 from filter import load_restaurants
 
-FIELDS = ["party_size", "max_price", "neighborhoods", "subway_lines", "diets", "open_until"]
+FIELDS = ["party_size", "max_price", "neighborhoods", "subway_lines", "diets", "open_until", "kind", "meal"]
+DEFAULTS = {"kind": "restaurant"}   # what an older test case means when it says nothing
 
 
 def same(got, expected):
@@ -30,12 +31,12 @@ def main():
     for number, case in enumerate(cases, start=1):
         print(f"  {number}/{len(cases)}...", flush=True)
         got = extract(case["message"], areas).model_dump()
-        wrong = [n for n in FIELDS if not same(got[n], case["expected"].get(n))]
+        wrong = [n for n in FIELDS if not same(got[n], case["expected"].get(n, DEFAULTS.get(n)))]
         for name in FIELDS:
             correct[name] += name not in wrong
         perfect += not wrong
         for name in wrong:
-            print(f"MISS {case['message']!r}\n     {name}: expected {case['expected'].get(name)}, got {got[name]}")
+            print(f"MISS {case['message']!r}\n     {name}: expected {case['expected'].get(name, DEFAULTS.get(name))}, got {got[name]}")
         time.sleep(5)   # stay under the free tier's requests-per-minute limit
 
     total = len(cases)

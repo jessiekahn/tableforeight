@@ -33,6 +33,8 @@ class Restaurant:
     website: str = ""
     hours: str = ""
     closes: float | None = None                 # latest closing, 24 = midnight
+    kind: str = "restaurant"                    # restaurant, bar or dessert
+    meals: set = field(default_factory=lambda: {"dinner"})   # breakfast, brunch, lunch, dinner
 
 
 @dataclass
@@ -44,6 +46,8 @@ class Request:
     subway_lines: set = field(default_factory=set)    # or near any of these
     diets: set = field(default_factory=set)           # all of these are required
     open_until: float | None = None                   # 24 = midnight, 25 = 1am
+    kind: str = "restaurant"                          # restaurant, bar or dessert
+    meal: str = "dinner"                              # only checked for restaurants
 
 
 def load_restaurants(path):
@@ -65,6 +69,9 @@ def load_restaurants(path):
                 website=(row.get("website") or "").strip(),
                 hours=(row.get("hours") or "").strip(),
                 closes=float(row["closes"]) if (row.get("closes") or "").strip() else None,
+                kind=(row.get("type") or "").strip().lower() or "restaurant",
+                # The list was built for dinner, so a blank means dinner.
+                meals=_split(row.get("meals") or "") or {"dinner"},
             )
             for row in csv.DictReader(f)
             if (row["name"] or "").strip()   # skip blank rows
@@ -74,6 +81,11 @@ def load_restaurants(path):
 def problems(restaurant, request):
     """Return the rules this restaurant breaks. An empty list means it fits."""
     found = []
+
+    if restaurant.kind != request.kind:
+        found.append("wrong type")
+    elif request.kind == "restaurant" and request.meal not in restaurant.meals:
+        found.append(f"not open for {request.meal}")
 
     wanted_areas = {n.lower() for n in request.neighborhoods}
     wanted_lines = {line.lower() for line in request.subway_lines}

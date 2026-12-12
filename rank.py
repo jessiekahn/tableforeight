@@ -36,6 +36,12 @@ def reasons(r, request):
     found = []
     if r.my_pick:
         found.append("one of Jessie's picks")
+    if r.kind == "bar":
+        found.append("a bar")
+    elif r.kind == "dessert":
+        found.append("a dessert spot")
+    elif request.meal != "dinner":
+        found.append(f"serves {request.meal}")
     wanted_areas = {n.lower() for n in request.neighborhoods}
     shared = r.subway_lines & {line.lower() for line in request.subway_lines}
     if r.neighborhood.lower() in wanted_areas:
@@ -75,6 +81,8 @@ def tradeoffs(r, request):
         unsure.append("diet options")
     if "reservation" in r.guessed:
         unsure.append("how hard it is to book")
+    if "meals" in r.guessed and r.kind == "restaurant" and request.meal != "dinner":
+        unsure.append("meal times")
     if unsure:
         found.append("unconfirmed: " + ", ".join(unsure))
     return found
@@ -82,5 +90,6 @@ def tradeoffs(r, request):
 
 def near_misses(restaurants, request, count=3):
     """When too little fits: places that break exactly one rule."""
-    close = [(r, problems(r, request)) for r in sorted(restaurants, key=score)]
+    same_kind = [r for r in restaurants if r.kind == request.kind]
+    close = [(r, problems(r, request)) for r in sorted(same_kind, key=score)]
     return [(r, broken[0]) for r, broken in close if len(broken) == 1][:count]

@@ -36,6 +36,8 @@ def show_understood(found):
         f"I read: {found.party_size or '?'} people · budget {budget} · "
         f"{where or 'anywhere'} · {', '.join(found.diets) or 'no diet needs'}"
         + (f" · open at {clock(found.open_until)}" if found.open_until is not None else "")
+        + (f" · {found.kind}" if found.kind != "restaurant" else "")
+        + (f" · {found.meal}" if found.meal else "")
     ))
     if found.other_needs:
         st.warning(safe("I can't check these, so ask the restaurant: " + ", ".join(found.other_needs)))

@@ -75,6 +75,8 @@ classDiagram
         subway_lines
         diets
         open_until
+        kind
+        meal
         other_needs
     }
     class Request {
@@ -84,6 +86,8 @@ classDiagram
         subway_lines
         diets
         open_until
+        kind
+        meal
     }
     class Restaurant {
         name
@@ -100,6 +104,8 @@ classDiagram
         website
         hours
         closes
+        kind
+        meals
     }
     Extraction --> Request : to_request
     Request --> Restaurant : problems checks
@@ -134,6 +140,11 @@ Each offer loosens one thing. Diets are never loosened.
 - **Diets:** the restaurant must list every one.
 - **Late night:** `closes` must reach the requested time (24 = midnight).
   Unknown closing time fails.
+- **Type:** `kind` is restaurant, bar or dessert. A search only returns
+  places of the same kind; the default is restaurant.
+- **Meal:** breakfast, brunch, lunch or dinner, checked for restaurants only.
+  Blank `meals` means dinner, and the app assumes dinner unless the group says
+  otherwise. Meals come from listed opening hours, so lunch and brunch are thin.
 - **Ranking:** favorites, then easier to book, then cheaper, preferring
   different cuisines.
 

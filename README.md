@@ -7,7 +7,8 @@ Paste messy group messages, get dinner spots that fit everyone.
 ## How it works
 
 1. **The AI reads.** Gemini turns the messages into structured fields: group
-   size, budget, location, diet and how late you need it open (`extract.py`).
+   size, budget, location, diet, how late you need it open, and whether you want
+   a restaurant, a bar or dessert, and which meal (`extract.py`).
 2. **Code decides.** Plain Python drops any restaurant that breaks one of those
    rules (`filter.py`).
 3. **Top three.** The matches are ranked and shown with reasons and tradeoffs
@@ -34,3 +35,5 @@ Diet tags are not allergy guarantees. Confirm with the restaurant.
 
 `restaurants.csv` is my own list. Some details are guesses (see the `guessed`
 column), and hours come from online listings, so check before you go.
+The `type` column is restaurant, bar or dessert; `meals` lists when a
+restaurant serves (blank means dinner).

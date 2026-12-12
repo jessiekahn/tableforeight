@@ -25,6 +25,8 @@ class Extraction(BaseModel):
     subway_lines: list[str] = Field(description="Subway lines the group would accept, such as L or 6.")
     diets: list[Literal["vegetarian", "vegan", "gluten-free"]] = Field(description="Diets the restaurant must serve.")
     open_until: float | None = Field(default=None, description="How late the restaurant must be open, on a 24-hour clock: 22 is 10pm, 24 is midnight, 25 is 1am. 'Late night' with no time means 23. null if not mentioned.")
+    kind: Literal["restaurant", "bar", "dessert"] = Field(default="restaurant", description="'bar' if the group wants drinks or a bar, 'dessert' for dessert, ice cream or sweets, otherwise 'restaurant'.")
+    meal: Literal["breakfast", "brunch", "lunch", "dinner"] | None = Field(default=None, description="Which meal, only if the group says so. null if not mentioned.")
     other_needs: list[str] = Field(description="Allergies or other must-haves that the fields above can't hold.")
 
 
@@ -37,7 +39,9 @@ Lines starting "App:" are questions this app asked. Use them to understand the
 group's replies. A suggestion in an App line applies only if the group accepts it.
 If the group accepts a higher price, that becomes the limit. If they agree to go
 anywhere, leave neighborhoods and subway_lines empty. If they agree to eat
-earlier, set open_until to null."""
+earlier, set open_until to null.
+Set kind to bar for drinks, dessert for sweets or ice cream, otherwise restaurant.
+Set meal only when the group names one (breakfast, brunch, lunch or dinner)."""
 
 
 def extract(messages, known_neighborhoods=()):
@@ -76,6 +80,8 @@ def to_request(found):
         subway_lines=set(found.subway_lines),
         diets=set(found.diets),
         open_until=found.open_until,
+        kind=found.kind,
+        meal=found.meal or "dinner",   # the app assumes dinner unless told otherwise
     )
 
 

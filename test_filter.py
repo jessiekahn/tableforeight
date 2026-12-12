@@ -1,6 +1,6 @@
 import unittest
 
-from filter import Request, find_matches, load_restaurants, problems
+from filter import Request, Restaurant, find_matches, load_restaurants, problems
 
 RESTAURANTS = load_restaurants("sample_restaurants.csv")
 
@@ -32,6 +32,31 @@ class FilterTests(unittest.TestCase):
             problems(steakhouse, request),
             ["wrong location", "over budget", "missing diet: vegan", "group too big"],
         )
+
+
+class KindAndMealTests(unittest.TestCase):
+    PLACES = [
+        Restaurant("Diner", "SoHo", {"c"}, 20, set(), 8, meals={"breakfast", "lunch", "dinner"}),
+        Restaurant("Bistro", "SoHo", {"c"}, 40, set(), 8),   # meals default to dinner
+        Restaurant("Wine Bar", "SoHo", {"c"}, 30, set(), 8, kind="bar"),
+        Restaurant("Gelato", "SoHo", {"c"}, 8, set(), 8, kind="dessert"),
+    ]
+
+    def found(self, request):
+        return [r.name for r in find_matches(self.PLACES, request)]
+
+    def test_default_is_dinner_at_a_restaurant(self):
+        self.assertEqual(self.found(Request(4)), ["Diner", "Bistro"])
+
+    def test_breakfast_only_where_served(self):
+        self.assertEqual(self.found(Request(4, meal="breakfast")), ["Diner"])
+
+    def test_bars_and_desserts_have_their_own_search(self):
+        self.assertEqual(self.found(Request(4, kind="bar")), ["Wine Bar"])
+        self.assertEqual(self.found(Request(4, kind="dessert")), ["Gelato"])
+
+    def test_meal_is_ignored_for_bars(self):
+        self.assertEqual(self.found(Request(4, kind="bar", meal="lunch")), ["Wine Bar"])
 
 
 if __name__ == "__main__":

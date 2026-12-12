@@ -187,5 +187,55 @@
       "diets": [],
       "open_until": 23
     }
+  },
+  {
+    "message": "drinks for 5 in the east village after dinner",
+    "expected": {
+      "party_size": 5,
+      "max_price": null,
+      "neighborhoods": [
+        "East Village"
+      ],
+      "subway_lines": [],
+      "diets": [],
+      "kind": "bar"
+    }
+  },
+  {
+    "message": "anyone want ice cream after? there's 4 of us, nothing over $15",
+    "expected": {
+      "party_size": 4,
+      "max_price": 15,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": [],
+      "kind": "dessert"
+    }
+  },
+  {
+    "message": "lunch for 6 near the 6 train, one vegan",
+    "expected": {
+      "party_size": 6,
+      "max_price": null,
+      "neighborhoods": [],
+      "subway_lines": [
+        "6"
+      ],
+      "diets": [
+        "vegan"
+      ],
+      "meal": "lunch"
+    }
+  },
+  {
+    "message": "brunch saturday, 8 people, under $35 each",
+    "expected": {
+      "party_size": 8,
+      "max_price": 35,
+      "neighborhoods": [],
+      "subway_lines": [],
+      "diets": [],
+      "meal": "brunch"
+    }
   }
 ]
