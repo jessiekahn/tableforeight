@@ -63,3 +63,17 @@ Lil Frankie's,East Village,F,45,vegetarian,10,Italian,Cash only,"price, max_part
 Kellogg's Diner,Williamsburg,L; G,30,vegetarian,8,Diner,,"price, max_party, diets, reservation",https://helpnewyork.com/where-to-eat-in-nyc-after-midnight-the-best-late-night-restaurants-by-borough-2026/,easy,,,Open 24 hours,30
 Empanada Mama,East Village,L,25,vegetarian,6,Colombian,,"price, max_party, diets, reservation",https://www.fkanyc.com/blog/best-late-night-food-nyc,easy,,,Open 24 hours,30
 7th Street Burger,East Village,6,20,,4,Burgers,Counter service,"price, max_party, reservation",https://helpnewyork.com/late-night-eats-nyc-after-midnight-borough-by-borough-may-2026/,easy,,,Fri-Sun to 3am,27
+Malai Marke,East Village,6,35,vegetarian,8,Indian,,"price, max_party, diets, reservation",https://www.timeout.com/newyork/restaurants/the-best-indian-restaurants-in-nyc,easy,,,,
+Brick Lane Curry House,East Village,6,40,vegetarian,10,Indian,,"price, max_party, diets, reservation",https://opentable.com.au/cuisine/best-indian-restaurants-east-village-ny,easy,,,,
+Gupshup,Gramercy,6; N; R; W,50,vegetarian,10,Indian,,"price, max_party, diets, reservation",https://www.timeout.com/newyork/restaurants/the-best-indian-restaurants-in-nyc,medium,,,,
+Bhatti Indian Grill,Murray Hill,6,45,vegetarian,12,Indian,,"price, max_party, diets, reservation",https://www.opentable.com/blog/?p=124116,easy,,,,
+Dhamaka,Lower East Side,F; J; M; Z,55,vegetarian,8,Indian,,"price, max_party, diets, reservation",https://devourtours.com/blog/indian-restaurants-nyc/,hard,,,,
+Din Tai Fung,Midtown,N; Q; R; W; 1,50,vegetarian,20,Taiwanese dumplings,Reservation only; private rooms up to 20,"price, max_party, diets",https://dtf.com/en/locations/new-york,hard,,https://dtf.com/en/locations/new-york,Mon-Thu 11am-10:30pm (listings differ),22.5
+Nom Wah Tea Parlor,Chinatown,6; N; Q; R; J; Z,30,vegetarian,8,Dim sum,,"price, max_party, diets, reservation",not checked online,medium,,,,
+Joe's Shanghai,Chinatown,6; N; Q; R; J; Z,35,vegetarian,12,Shanghainese,,"price, max_party, diets, reservation",not checked online,easy,,,,
+Tasty Hand-Pulled Noodles,Chinatown,6; N; Q; R; J; Z,20,vegetarian,6,Chinese noodles,,"price, max_party, diets, reservation",https://www.cheapism.com/cheap-eats-nyc-3680,easy,,https://tastyhandpullednoodlesnyc.com/,10:30am-10:30pm daily,22.5
+Ichibantei,East Village,L,25,vegetarian,8,Japanese,Casual,"price, max_party, diets, reservation",https://theinfatuation.com/new-york/guides/best-affordable-restaurants-east-village,easy,,,"To 3am weekdays, 4am weekends",28
+Big Wong King,Chinatown,6; N; Q; R; J; Z,15,,6,Cantonese,Casual,"price, max_party, diets, reservation",https://www.cheapism.com/cheap-eats-nyc-3680,easy,,,Mon-Thu 8:30am-9pm; Fri-Sun to 9:30pm,21.5
+Lui's Thai Food,East Village,L,20,vegetarian,6,Thai,Casual,"price, max_party, diets, reservation, subway_lines",https://theinfatuation.com/new-york/guides/best-affordable-restaurants-east-village,easy,,,,
+Vanessa's Dumpling House,Lower East Side,F; J; M; Z,15,vegetarian,8,Dumplings,"Casual, counter style","price, max_party, diets, reservation",https://thesavvybackpacker.com/city-guide/best-cheap-budget-restaurants-in-nyc/,easy,,,,
+Joe's Pizza,Greenwich Village,A; B; C; D; E; F; M; 1,12,vegetarian,4,Pizza,"Slice shop, standing room","price, max_party, diets, reservation",https://www.klook.com/blog/nyc-affordable-restaurants/,easy,,,,
